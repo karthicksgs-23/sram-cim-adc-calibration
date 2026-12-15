@@ -1,0 +1,11 @@
+encoding,method,rms_ob_lsb_mean,rms_ob_lsb_std,ser_db
+ob,digital_4b,1.2324,0.0304,18.67
+ob,none,4.1622,0.1941,8.09
+ob,adc_only,1.4510,0.0961,17.25
+ob,joint+remap,1.4266,0.0851,17.39
+ob,oracle+remap,1.4229,0.0827,17.42
+diff,digital_4b,1.2324,0.0304,18.67
+diff,none,3.6050,0.1710,9.34
+diff,adc_only,1.3613,0.0267,17.80
+diff,joint+remap,1.3537,0.0277,17.85
+diff,oracle+remap,1.3472,0.0215,17.89

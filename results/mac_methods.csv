@@ -1,0 +1,7 @@
+method,rms_lsb_mean,rms_lsb_std
+digital_4b,1.2324,0.0304
+none,4.1622,0.1941
+adc_only,1.4510,0.0961
+separate+remap,1.4266,0.0849
+joint+remap,1.4260,0.0843
+oracle+remap,1.4224,0.0829

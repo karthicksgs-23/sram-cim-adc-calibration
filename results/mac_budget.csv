@@ -1,0 +1,13 @@
+n_cal,method,ratio_rel_err_pct,adc_gain_ratio_err_pct
+32,separate,3.242,0.430
+32,joint,2.826,0.356
+64,separate,2.007,0.269
+64,joint,1.912,0.240
+128,separate,1.443,0.183
+128,joint,1.416,0.167
+256,separate,1.123,0.137
+256,joint,1.116,0.128
+512,separate,0.961,0.101
+512,joint,0.960,0.096
+1024,separate,0.885,0.081
+1024,joint,0.884,0.077
